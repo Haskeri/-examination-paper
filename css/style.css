@@ -1,0 +1,39 @@
+{\rtf1\ansi\ansicpg1251\cocoartf2822
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww12720\viewh7800\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 :root \{\
+  --lp-radius: 18px;\
+\}\
+\
+body \{\
+  background: #f6f7fb;\
+\}\
+\
+.brand-badge \{\
+  width: 34px;\
+  height: 34px;\
+  display: inline-flex;\
+  align-items: center;\
+  justify-content: center;\
+  background: rgba(255,255,255,0.2);\
+  border: 1px solid rgba(255,255,255,0.35);\
+  border-radius: 10px;\
+  font-weight: 700;\
+\}\
+\
+.rounded-4 \{\
+  border-radius: var(--lp-radius) !important;\
+\}\
+\
+#alertsArea .alert \{\
+  border-radius: 14px;\
+\}\
+\
+.table td, .table th \{\
+  vertical-align: middle;\
+\}\
+}
